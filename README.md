@@ -1,6 +1,6 @@
 &#128073; [**THE MOST RECENT _BULLETIN_ HERE**][ref_current] &#128072;
 
-[ref_current]:bulletins/bulletin-2026-11-27.md
+[ref_current]:bulletins/bulletin-2026-12-04.md
 
 _Bulletin_ is updated weekly at Fridays. Friday is hardcoded.
 
@@ -14,6 +14,7 @@ The [list of feeds][ref_feeds] comes from my [bookmarks][ref_tw].
 
 # Past bulletins:
 
+- [2026-12-04](bulletins/bulletin-2026-12-04.md)
 - [2026-11-27](bulletins/bulletin-2026-11-27.md)
 - [2026-11-20](bulletins/bulletin-2026-11-20.md)
 - [2026-11-13](bulletins/bulletin-2026-11-13.md)
